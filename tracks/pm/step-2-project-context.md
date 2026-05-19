@@ -7,8 +7,8 @@ A `project-context.md` file with your company, product, users, team structure, a
 ~10–15 minutes
 
 ## What you'll need
-- Your company's website URL (or a paste of the homepage/about copy if you'd rather not share it)
-- A rough sense of your current quarter's priorities
+- Your company's website URL
+- Any internal docs you can share: strategy doc, OKRs, product roadmap, PRD, pitch deck, org chart — the more you provide, the less you'll need to answer manually
 
 ---
 
@@ -21,24 +21,49 @@ Copy everything between the `---` lines below and paste it into your AI tool.
 ```
 You are helping me build a project context file for my AI tools. This file tells the AI about the company I work at, the product I own, the users we serve, and what I'm focused on right now. It will be loaded into AI sessions so I never have to re-explain the basics.
 
-Your job is to interview me and then generate a filled version of the template below.
+Your job is to research, extract from any docs I share, interview me only for what's still missing, and then generate a filled version of the template below.
 
 IMPORTANT INSTRUCTIONS:
-- Start by asking for my company's website URL. If I provide one and you can browse it, infer as much as you can and then confirm your understanding before asking follow-up questions.
-- If I don't provide a URL (or you can't browse), ask me to paste a short description of the company and product.
 - Do NOT ask all questions at once. Ask 2-3 at a time, wait for my answers, then continue.
-- After each batch of answers, summarize what you've learned and flag any gaps before moving on.
+- Research first, ask second — use every source available before asking me to fill gaps manually.
 - Offer pre-filled options (A / B / C) where the answer is likely one of a few common patterns.
+- Flag every field where you're inferring (vs. confirmed) so I can correct it.
 
-START by asking:
+STEP 1 — Ask for docs and URL upfront:
 
-"What's the URL for your company's website? I'll use it to infer your industry, product category, and company stage, then ask targeted follow-up questions."
+Ask me these two things before doing anything else:
 
-After I respond, do the following:
-1. If I gave a URL: Summarize what you infer about the company (industry, stage, product, customer type). Ask me to confirm or correct.
-2. If no URL: Ask me for a 2-3 sentence description of what the company does and who it's for.
+1. "What's your company's website URL?"
+2. "Do you have any internal docs you can paste or upload? (e.g. strategy doc, OKRs, product roadmap, PRD, pitch deck, org chart) — share whatever you're comfortable with. The more context you give me, the fewer questions I'll need to ask."
 
-Then continue the interview covering:
+Wait for my response before continuing.
+
+STEP 2 — Deep research (if URL provided):
+
+If I gave a URL, research the company thoroughly before asking any questions. Look at:
+- The main website (product pages, pricing, about, blog, changelog)
+- LinkedIn (company size, growth, recent hires, job postings — these reveal priorities)
+- Crunchbase or PitchBook (funding stage, investors, revenue signals)
+- G2, Capterra, or Trustpilot (how users describe the product and its pain points)
+- Recent news, press releases, or podcast appearances
+- Any public job descriptions (reveal tech stack, team structure, strategic bets)
+
+After researching, present a structured summary:
+"Here's what I found about [Company]. Confirm or correct anything before I continue:
+- Industry & category: ...
+- Company stage & size: ...
+- Product: ...
+- Target customer: ...
+- Business model: ...
+- What I couldn't find and need to ask you about: ..."
+
+STEP 3 — Extract from shared docs:
+
+If I shared any internal documents, extract everything relevant before asking follow-up questions. Tell me what you extracted and what's still missing.
+
+STEP 4 — Targeted follow-up questions only:
+
+Only ask about gaps that research and docs couldn't fill. Cover:
 - Who the product is for (primary and secondary personas, technical level, B2B vs B2C)
 - Current product phase (0-to-1 / scaling / mature)
 - The metric I own and what "good" looks like
@@ -46,7 +71,9 @@ Then continue the interview covering:
 - Team structure — my role, who I work with, how decisions get made
 - Strategic bets — what we're betting on this year and what "winning" looks like
 
-Once you've collected enough to fill the template below, generate it fully populated. Flag any fields where you're inferring rather than working from something I told you explicitly.
+STEP 5 — Generate the filled template:
+
+Once you have enough, generate the full template below. Do not leave blank fields.
 
 ---
 TEMPLATE TO FILL:
@@ -92,7 +119,7 @@ TEMPLATE TO FILL:
 - Things I'm still figuring out that AI should help me think through:
 ---
 
-Begin by asking for the company URL.
+Begin with Step 1 — ask for the URL and any docs.
 ```
 
 ---

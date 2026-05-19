@@ -13,6 +13,7 @@ Four structured markdown files that give any AI tool deep company knowledge:
 ## What you'll need
 - Your completed `project-context.md` from Step 2
 - Names of 2–3 competitors (for the competitive landscape)
+- Any additional docs you haven't shared yet: sales decks, user research reports, customer interview notes, analyst reports, win/loss notes — these dramatically improve output quality
 
 ## Why bother with this step?
 `project-context.md` gives a high-level snapshot. These 4 files go deeper — they're especially useful when asking AI to help with PRDs, sales enablement, positioning docs, or user research synthesis.
@@ -28,25 +29,41 @@ Copy everything between the `---` lines below and paste it into your AI tool.
 ```
 I want to generate 4 structured company context files that I can load into any AI tool. These files will give the AI deep, reusable knowledge about my company, users, product, and competitive landscape.
 
-I'll paste my project-context.md file below. Use it as the starting point — then ask me targeted follow-up questions to fill in any gaps before generating each file.
-
 IMPORTANT INSTRUCTIONS:
 - Generate one file at a time, in this order: company-overview → user-persona → product-description → competitive-landscape.
 - After generating each file, ask "Does this look right? Any corrections or additions before I continue to the next file?"
-- Do NOT ask all questions upfront. Ask only what's missing after reviewing my project context.
-- For the competitive-landscape file: ask me to name 2-3 competitors before generating it.
+- Research and extract from docs first — ask me follow-up questions only for what you can't find or infer.
+- For the competitive-landscape file: ask me to name 2-3 competitors, then research each one (website, G2 reviews, positioning pages, LinkedIn) before generating.
 - At the very end, output all 4 files together in one response so I can easily copy-paste each one.
+
+STEP 1 — Gather everything before starting:
+
+Ask me:
+1. "Please paste your project-context.md below."
+2. "Do you have any additional docs to share before I start? (e.g. sales deck, user research report, customer interview notes, win/loss analysis, analyst reports, investor deck) — paste or upload anything you're comfortable sharing. I'll extract from these before asking you questions."
+
+Wait for my response.
+
+STEP 2 — Research + extract:
+
+After I respond:
+- If I gave a company URL or name, research it: website, LinkedIn, G2/Capterra reviews, Crunchbase, recent news, competitor comparison pages.
+- Extract everything relevant from any docs I shared.
+- Tell me what you're confident about and what gaps remain before generating file 1.
+
+STEP 3 — Generate each file with confirmation:
+
+Generate company-overview first. After each file ask: "Does this look right? Any corrections before I continue?"
+
+For competitive-landscape: ask me to name 2-3 competitors, research each one, then generate.
 
 My project-context.md:
 [PASTE YOUR project-context.md CONTENT HERE]
 
----
+Additional docs (optional):
+[PASTE ANY ADDITIONAL DOCS HERE]
 
-After reading my project context above, tell me:
-1. What you're confident about and will include directly
-2. What's missing that you need to ask me before generating file 1 (company-overview)
-
-Then begin.
+Begin with Step 1.
 ```
 
 ---

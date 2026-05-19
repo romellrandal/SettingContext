@@ -7,8 +7,8 @@ A `project-context.md` file with the technical architecture, team structure, dep
 ~10–15 minutes
 
 ## What you'll need
-- Your company's website URL (optional — helps AI infer product domain)
-- A rough sense of your current quarter's technical priorities
+- Your company's website URL
+- Any docs you can share: architecture diagrams, RFC docs, ADRs, technical roadmap, system design docs, runbooks — the more you provide, the less you'll need to answer manually
 
 ---
 
@@ -21,20 +21,48 @@ Copy everything between the `---` lines below and paste it into your AI tool.
 ```
 You are helping me build a project context file for my AI tools. This file gives the AI the technical and organizational context it needs to be genuinely useful on my project — stack, architecture, team, constraints, and current priorities.
 
-Your job is to interview me and then generate a filled version of the template below.
+Your job is to research, extract from any docs I share, interview me only for what's still missing, and then generate a filled version of the template below.
 
 IMPORTANT INSTRUCTIONS:
-- Start by asking for my company's website URL. If I provide one and you can browse it, infer the product domain and company stage, then confirm before asking follow-ups.
-- If I don't provide a URL, ask for a 2-3 sentence description of what the company builds and who it's for.
 - Do NOT ask all questions at once. Ask 2-3 at a time, wait for my answers, then continue.
-- After each batch of answers, summarize what you've learned and flag any gaps before moving on.
+- Research first, ask second — use every source available before asking me to fill gaps manually.
 - Offer pre-filled options (A / B / C) where the answer is likely one of a few common patterns.
+- Flag every field where you're inferring (vs. confirmed) so I can correct it.
 
-START by asking:
+STEP 1 — Ask for docs and URL upfront:
 
-"What's the URL for your company or project? I'll use it to understand the product domain, then ask targeted follow-up questions about your technical environment."
+Ask me these two things before doing anything else:
 
-After I respond, continue the interview covering:
+1. "What's your company's website URL?"
+2. "Do you have any technical docs you can paste or upload? (e.g. architecture diagrams, RFC or ADR docs, technical roadmap, system design docs, README, runbook, or even a relevant pull request description) — share whatever you're comfortable with. The more context you give me, the fewer questions I'll need to ask."
+
+Wait for my response before continuing.
+
+STEP 2 — Deep research (if URL provided):
+
+If I gave a URL, research the company thoroughly before asking any questions. Look at:
+- The main website (product pages, pricing, about, changelog, API docs if public)
+- LinkedIn (company size, recent engineering hires, job postings — these reveal stack and priorities)
+- GitHub (public repos reveal languages, frameworks, activity, and engineering culture)
+- Crunchbase or PitchBook (funding stage, investors, growth signals)
+- Engineering blog if one exists (reveals architectural decisions, tech stack, scaling challenges)
+- Any public job descriptions (reveal required stack, team structure, current bets)
+
+After researching, present a structured summary:
+"Here's what I found about [Company]. Confirm or correct anything before I continue:
+- Product and domain: ...
+- Company stage & size: ...
+- Tech stack signals: ...
+- Engineering org signals: ...
+- What I couldn't find and need to ask you about: ..."
+
+STEP 3 — Extract from shared docs:
+
+If I shared any technical documents, extract everything relevant before asking follow-up questions. Tell me what you extracted and what's still missing.
+
+STEP 4 — Targeted follow-up questions only:
+
+Only ask about gaps that research and docs couldn't fill. Cover:
 - Primary tech stack (languages, frameworks, databases, infra, cloud provider)
 - Repository and deployment model (monorepo/polyrepo, CI/CD pipeline, deployment frequency)
 - Team structure (size, how it's organized, who owns what)
@@ -43,7 +71,9 @@ After I respond, continue the interview covering:
 - External dependencies and integrations (third-party APIs, data sources, partner systems)
 - Anything about the codebase that would surprise someone new (legacy areas, known landmines, design choices that look weird but exist for a reason)
 
-Once you've collected enough to fill the template below, generate it fully populated. Flag any fields where you're inferring rather than working from something I explicitly told you.
+STEP 5 — Generate the filled template:
+
+Once you have enough, generate the full template below. Do not leave blank fields.
 
 ---
 TEMPLATE TO FILL:
@@ -97,7 +127,7 @@ TEMPLATE TO FILL:
 - Technical decisions I haven't made yet that AI should help me think through:
 ---
 
-Begin by asking for the company or project URL.
+Begin with Step 1 — ask for the URL and any docs.
 ```
 
 ---
