@@ -107,6 +107,13 @@ Begin the interview now with the first 2 questions.
 3. Save the file as `global-context.md` in a folder you'll remember (e.g., `~/ai-context/`)
 4. See [examples/global-context-pm.md](../../examples/global-context-pm.md) to compare against a well-populated example
 
+**If you're using Claude Code, wire it in now:**
+```bash
+mkdir -p ~/.claude
+cp ~/ai-context/global-context.md ~/.claude/CLAUDE.md
+```
+Then verify it worked — open Claude Code anywhere and ask: *"What do you know about how I like to work?"*
+
 ## Tips
 - Be specific. "I prefer bullets" is weaker than "I prefer bullets for options and short prose for 'why' explanations."
 - The "What to Avoid" section is your biggest lever — tell it exactly what annoys you about generic AI responses.

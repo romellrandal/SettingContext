@@ -131,6 +131,13 @@ Begin with Step 1 — ask for the URL and any docs.
 3. Save as `project-context.md` in the same folder as your `global-context.md`
 4. See [examples/project-context-saas.md](../../examples/project-context-saas.md) to compare against a well-populated example
 
+**If you're using Claude Code, wire it in now:**
+```bash
+# Run this from inside your project directory
+cp ~/ai-context/project-context.md ./CLAUDE.md
+```
+Then verify it worked — open Claude Code inside your project and ask: *"What product am I building and who are the users?"*
+
 ## Tips
 - One project context file per product or workstream — if you work across multiple, run this once for each.
 - Update it at the start of each quarter — priorities change, and stale context is worse than no context.

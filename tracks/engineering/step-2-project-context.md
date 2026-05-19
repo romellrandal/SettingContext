@@ -139,6 +139,13 @@ Begin with Step 1 — ask for the URL and any docs.
 3. Save as `project-context.md` in the same folder as your `global-context.md`
 4. See [examples/project-context-saas.md](../../examples/project-context-saas.md) for a reference (note: it's PM-oriented, but the format applies)
 
+**If you're using Claude Code, wire it in now:**
+```bash
+# Run this from inside your project directory
+cp ~/ai-context/project-context.md ./CLAUDE.md
+```
+Then verify it worked — open Claude Code inside your project and ask: *"What's my tech stack and what are the current technical priorities?"*
+
 ## Tips
 - One context file per codebase/service — if you work across multiple repos, run this once per major one.
 - The constraints section prevents AI from suggesting solutions that can't work in your environment (e.g., "just add Redis" when you're on a managed DB with no sidecar support).
